@@ -1,0 +1,15 @@
+
+[
+    {
+        "name": "Google",
+        "url": "https://www.google.com"
+    },
+    {
+        "name": "GitHub",
+        "url": "https://api.github.com"
+    },
+    {
+        "name": "JSONPlaceholder",
+        "url": "https://jsonplaceholder.typicode.com/posts/1"
+    }
+]
